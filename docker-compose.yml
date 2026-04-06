@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  shiny:
+    build: .
+    container_name: shiny_dashboard
+    ports:
+      - "3838:3838"
+    volumes:
+      - .:/srv/shiny-server
+    restart: always
